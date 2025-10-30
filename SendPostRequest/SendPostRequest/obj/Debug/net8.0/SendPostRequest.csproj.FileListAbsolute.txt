@@ -1,0 +1,15 @@
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\bin\Debug\net8.0\SendPostRequest.exe
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\bin\Debug\net8.0\SendPostRequest.deps.json
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\bin\Debug\net8.0\SendPostRequest.runtimeconfig.json
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\bin\Debug\net8.0\SendPostRequest.dll
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\bin\Debug\net8.0\SendPostRequest.pdb
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\obj\Debug\net8.0\SendPostRequest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\obj\Debug\net8.0\SendPostRequest.AssemblyInfoInputs.cache
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\obj\Debug\net8.0\SendPostRequest.AssemblyInfo.cs
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\obj\Debug\net8.0\SendPostRequest.csproj.CoreCompileInputs.cache
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\obj\Debug\net8.0\SendPostRequest.sourcelink.json
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\obj\Debug\net8.0\SendPostRequest.dll
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\obj\Debug\net8.0\refint\SendPostRequest.dll
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\obj\Debug\net8.0\SendPostRequest.pdb
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\obj\Debug\net8.0\SendPostRequest.genruntimeconfig.cache
+C:\Users\bjari\source\repos\SendPostRequest\SendPostRequest\obj\Debug\net8.0\ref\SendPostRequest.dll

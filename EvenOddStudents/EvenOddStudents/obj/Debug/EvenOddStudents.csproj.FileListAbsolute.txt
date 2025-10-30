@@ -1,0 +1,2 @@
+C:\Users\bjari\source\repos\EvenOddStudents\EvenOddStudents\obj\Debug\EvenOddStudents.csproj.AssemblyReference.cache
+C:\Users\bjari\source\repos\EvenOddStudents\EvenOddStudents\obj\Debug\EvenOddStudents.csproj.CoreCompileInputs.cache
